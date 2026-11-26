@@ -187,7 +187,7 @@
           <p class="card-price">${p.card.prefixo ? `<span class="pre">${p.card.prefixo}</span>` : ''}<strong>${brl(p.card.preco)}</strong><span class="suf">${p.card.sufixo}</span></p>
           <p class="card-note">${n.startsWith('mín') ? `(${n})` : n}</p>
           <div class="card-actions">
-            <a class="btn btn-wa" href="${waProduto(p, sel, p.qtdMin)}" target="_blank" rel="noopener">${ic('whatsapp')} Pedir no WhatsApp</a>
+            <a class="btn btn-wa" href="${waProduto(p, sel, p.qtdMin)}" target="_blank" rel="noopener">${ic('whatsapp')}<span>Pedir no WhatsApp</span></a>
             <button type="button" class="btn btn-outline" data-quick="${p.id}">Espiar</button>
             <button type="button" class="btn-bag" data-add="${p.id}" aria-label="Adicionar ${esc(p.nome)} à sacola" title="+ Sacola">${ic('plus')}</button>
           </div>
