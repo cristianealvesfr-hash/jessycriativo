@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jessy Criativa Personalizados | Polaroides, Calendários 2027, Bottons, Ímãs e Natal</title>
+  <meta name="description" content="Papelaria personalizada, polaroides, calendários 2027, bottons, ímãs e enfeites de Natal feitos com as suas fotos. Peça direto pelo WhatsApp.">
+  <meta name="theme-color" content="#E56B9C">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#catalogo">Ir para o catálogo</a>
+
+  <!-- TOPBAR (desktop) -->
+  <div class="topbar">
+    <div class="container topbar-in">
+      <div class="topbar-social">
+        <a href="#" id="link-instagram" target="_blank" rel="noopener" aria-label="Instagram da Jessy Criativa"><i data-i="instagram"></i></a>
+        <a href="#" id="link-tiktok" target="_blank" rel="noopener" aria-label="TikTok da Jessy Criativa"><i data-i="tiktok"></i></a>
+      </div>
+      <p>Produção artesanal personalizada &bull; Enviamos para todo o Brasil</p>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="header">
+    <div class="container header-main">
+      <div class="hdr-left">
+        <button class="icon-btn hdr-search-btn" type="button" data-open="search" aria-label="Buscar produtos"><i data-i="search"></i></button>
+        <form class="search-form" id="search-form" role="search" autocomplete="off">
+          <label class="sr-only" for="q-desktop">Buscar produtos</label>
+          <input id="q-desktop" type="search" placeholder="O que você está buscando?" enterkeyhint="search">
+          <button type="submit" aria-label="Buscar"><i data-i="search"></i></button>
+        </form>
+      </div>
+
+      <a class="logo" href="#inicio" aria-label="Jessy Criativa Personalizados - início">
+        <img src="assets/logo-jessy-criativa.jpg" alt="Jessy Criativa - Bottons e ímãs personalizados" width="640" height="702">
+      </a>
+
+      <div class="hdr-right">
+        <div class="dropdown hdr-atend" id="atend">
+          <button class="hdr-link" type="button" aria-expanded="false" aria-controls="atend-menu" data-dropdown="atend">
+            <i data-i="headset"></i><span>Atendimento</span><i data-i="chevron-down" class="chev"></i>
+          </button>
+          <div class="dropdown-menu" id="atend-menu">
+            <p class="dd-title">Fale com a Jessy</p>
+            <a class="dd-wa" href="#" data-wa-generic target="_blank" rel="noopener"><i data-i="whatsapp"></i><span><strong>WhatsApp</strong><small id="dd-phone"></small></span></a>
+            <p class="dd-hours"><i data-i="clock"></i><span id="dd-hours"></span></p>
+          </div>
+        </div>
+        <button class="hdr-link bag-btn" type="button" data-open="bag" aria-label="Abrir sacola de pedido">
+          <span class="bag-ico"><i data-i="shopping-bag"></i><span class="bag-count" id="bag-count" hidden>0</span></span>
+          <span class="bag-label">Meu Pedido</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Nav desktop -->
+    <nav class="main-nav" aria-label="Navegação principal">
+      <div class="container">
+        <ul>
+          <li><a href="#inicio" data-cat="todos" data-scroll="top">Início</a></li>
+          <li><a href="#catalogo" data-cat="polaroides">Polaroides</a></li>
+          <li><a href="#catalogo" data-cat="calendarios">Calendários 2027</a></li>
+          <li><a href="#catalogo" data-cat="bottons">Bottons &amp; Ímãs</a></li>
+          <li><a href="#catalogo" data-cat="natal">Natal Personalizado</a></li>
+          <li><a href="#como-funciona">Como Funciona</a></li>
+          <li><a href="#" data-wa-generic target="_blank" rel="noopener">Fale no WhatsApp</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Pílulas mobile -->
+    <div class="pills" id="pills" aria-label="Categorias"></div>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO -->
+    <section class="hero" id="banner" aria-roledescription="carrossel" aria-label="Destaques da loja">
+     <div class="banner-track" id="banner-track" tabindex="0">
+
+      <!-- SLIDE 1: NATAL -->
+      <article class="slide slide-natal active" role="group" aria-roledescription="slide" aria-label="1 de 2">
+        <img class="natal-bg" src="assets/banner-natal.jpg" alt="" aria-hidden="true">
+        <div class="natal-in">
+          <div class="natal-copy">
+            <span class="eyebrow">Natal Personalizado</span>
+            <h1>Sua foto, o seu Natal e a sua árvore cheia de memórias</h1>
+            <p>Estrelas, bolinhas e enfeites personalizados com as fotos da sua família. Cada peça é montada com carinho para ficar guardada no coração.</p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#catalogo" data-cat="natal">Ver Natal Personalizado <i data-i="arrow-down"></i></a>
+              <a class="btn btn-ghost" href="#como-funciona">Como funciona</a>
+            </div>
+            <ul class="natal-chips">
+              <li>Estrelas e Bolinhas R$ 8,90</li>
+              <li>Enfeite com botton R$ 15,00</li>
+            </ul>
+          </div>
+          <figure class="natal-photo">
+            <img src="assets/banner-natal.jpg" alt="Enfeite de árvore de Natal com laço vermelho e foto de família dentro" width="1254" height="1254" fetchpriority="high">
+            <div class="stamp"><span>Feito com<br>suas memórias</span></div>
+          </figure>
+        </div>
+      </article>
+
+      <!-- SLIDE 2: CALENDÁRIOS 2027 -->
+      <article class="slide slide-cal" role="group" aria-roledescription="slide" aria-label="2 de 2">
+      <div class="container hero-in">
+        <div class="hero-copy">
+          <span class="eyebrow">Coleção 2027</span>
+          <h2 id="hero-title">Calendários 2027 &amp; Natal Personalizado</h2>
+          <p>Calendários, polaroides e enfeites de árvore feitos com as suas fotos. Você escolhe, pede pelo WhatsApp e acompanha tudo direto com a gente.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#catalogo">Ver vitrine <i data-i="arrow-down"></i></a>
+            <a class="btn btn-outline" href="#como-funciona">Como funciona</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="false">
+          <figure class="frame frame-a"><img src="assets/calendario-polaroide.jpg" alt="Calendário polaroide imantado 2027 com fotos de família" width="1086" height="1448" fetchpriority="high"></figure>
+          <figure class="frame frame-b"><img src="assets/enfeite-botton.jpg" alt="Enfeites de árvore de Natal com fotos personalizadas" width="1254" height="1254"></figure>
+          <div class="stamp"><span>Feito com<br>suas memórias</span></div>
+        </div>
+      </div>
+      </article>
+     </div>
+
+     <button type="button" class="banner-arrow prev" data-banner="-1" aria-label="Banner anterior"><i data-i="chevron-left"></i></button>
+     <button type="button" class="banner-arrow next" data-banner="1" aria-label="Próximo banner"><i data-i="chevron-right"></i></button>
+     <div class="banner-dots" role="group" aria-label="Escolher banner">
+       <button type="button" class="dot active" data-dot="0" aria-label="Banner 1: Natal Personalizado" aria-current="true"></button>
+       <button type="button" class="dot" data-dot="1" aria-label="Banner 2: Calendários 2027"></button>
+     </div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section class="perks" aria-label="Diferenciais">
+      <div class="container">
+        <ul class="perks-list">
+          <li><span class="perk-ico"><i data-i="printer"></i></span><div><h2>Impressão fotográfica de alta definição</h2><p>Cores vivas e fotos nítidas.</p></div></li>
+          <li><span class="perk-ico"><i data-i="magnet"></i></span><div><h2>Manta magnética total</h2><p>Nos itens imantados, do canto ao canto.</p></div></li>
+          <li><span class="perk-ico"><i data-i="palette"></i></span><div><h2>Personalização 100% do seu jeito</h2><p>Sua foto, sua arte, suas cores.</p></div></li>
+          <li><span class="perk-ico"><i data-i="whatsapp"></i></span><div><h2>Atendimento direto pelo WhatsApp</h2><p>Sem intermediários, do pedido à entrega.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="catalog" id="catalogo" aria-labelledby="cat-title">
+      <div class="container">
+        <h2 class="sr-only" id="cat-title">Catálogo personalizado</h2>
+
+        <div class="toolbar" id="toolbar">
+          <nav class="breadcrumb" aria-label="Você está em">
+            <a href="#inicio" data-cat="todos" data-scroll="top">Início</a>
+            <i data-i="chevron-right"></i>
+            <span id="crumb-current">Catálogo Personalizado</span>
+          </nav>
+          <button class="btn-filter" type="button" data-open="filters"><i data-i="sliders"></i> Filtrar <span class="filter-dot" id="filter-dot" hidden></span></button>
+          <div class="sort">
+            <label for="sort">Ordenar por</label>
+            <div class="select-wrap">
+              <select id="sort">
+                <option value="popular">Mais pedidos</option>
+                <option value="price-asc">Menor preço</option>
+                <option value="price-desc">Maior preço</option>
+                <option value="az">A-Z</option>
+              </select>
+              <i data-i="chevron-down"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-layout">
+          <aside class="sidebar" id="sidebar" aria-label="Filtros"></aside>
+          <div class="catalog-main">
+            <p class="result-count" id="result-count" aria-live="polite"></p>
+            <div class="grid" id="grid"></div>
+            <div class="empty" id="empty" hidden>
+              <h3>Não encontramos esse produto por aqui</h3>
+              <p>Mas a gente pode criar para você. Conte o que você procura no WhatsApp.</p>
+              <div class="empty-actions">
+                <button class="btn btn-outline" type="button" data-clear-filters>Limpar filtros</button>
+                <a class="btn btn-wa" href="#" data-wa-custom target="_blank" rel="noopener"><i data-i="whatsapp"></i> Pedir orçamento</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section class="how" id="como-funciona" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Passo a passo</span>
+          <h2 id="how-title">Como funciona seu pedido personalizado</h2>
+        </div>
+        <ol class="steps">
+          <li><span class="step-n">1</span><h3>Escolha suas peças</h3><p>Navegue pelo catálogo e escolha as peças e as quantidades.</p></li>
+          <li><span class="step-n">2</span><h3>Vá ao WhatsApp</h3><p>Clique para abrir o WhatsApp com o seu pedido pronto, sem precisar digitar nada.</p></li>
+          <li><span class="step-n">3</span><h3>Envie suas fotos</h3><p>Mande as fotos pelo chat. Nós montamos a arte com carinho e enviamos para você!</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROVA SOCIAL -->
+    <section class="proof" aria-labelledby="proof-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Prova social</span>
+          <h2 id="proof-title">Mimos e Memórias Reais</h2>
+        </div>
+        <!-- ATENÇÃO: textos de exemplo. Troque por avaliações reais das suas clientes. -->
+        <ul class="mural">
+          <li class="note n1"><figure><img src="assets/calendario-polaroide.jpg" alt="Calendário polaroide 2027" loading="lazy" width="1086" height="1448"></figure><blockquote>“As fotos saíram nítidas e as cores bem vivas. Ficou lindo na geladeira.”</blockquote><cite>Cliente &bull; Calendário Polaroide</cite></li>
+          <li class="note n2"><figure><img src="assets/bolinhas-1.jpg" alt="Bolinhas de Natal com fotos" loading="lazy" width="1254" height="1254"></figure><blockquote>“Chegou tudo muito bem embalado, com um cuidado que dá para ver.”</blockquote><cite>Cliente &bull; Bolinhas de Natal</cite></li>
+          <li class="note n3"><figure><img src="assets/enfeite-botton.jpg" alt="Enfeites de árvore de Natal" loading="lazy" width="1254" height="1254"></figure><blockquote>“Enfeitei a árvore com as fotos da família. Todo mundo elogiou.”</blockquote><cite>Cliente &bull; Enfeite de Natal</cite></li>
+          <li class="note n4"><figure><img src="assets/mini-calendarios-1.jpg" alt="Mini calendários 2027" loading="lazy" width="1254" height="1254"></figure><blockquote>“Fiz de lembrancinha e atendimento pelo WhatsApp foi super atencioso.”</blockquote><cite>Cliente &bull; Mini Calendários</cite></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="duvidas" aria-labelledby="faq-title">
+      <div class="container faq-in">
+        <div class="section-head">
+          <span class="eyebrow">Tire suas dúvidas</span>
+          <h2 id="faq-title">Dúvidas Frequentes</h2>
+        </div>
+        <div class="acc" id="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="f-col f-about">
+        <img src="assets/logo-jessy-criativa.jpg" alt="Jessy Criativa Personalizados" width="640" height="702" loading="lazy">
+        <h3>Sobre a Jessy Criativa Personalizados</h3>
+        <p>Papelaria personalizada, bottons, ímãs e presentes criativos feitos à mão, com carinho e com as suas memórias.</p>
+      </div>
+      <div class="f-col">
+        <h3>Departamentos</h3>
+        <ul>
+          <li><a href="#catalogo" data-cat="polaroides">Polaroides &amp; Fotos</a></li>
+          <li><a href="#catalogo" data-cat="calendarios">Calendários 2027</a></li>
+          <li><a href="#catalogo" data-cat="natal">Natal Personalizado</a></li>
+          <li><a href="#catalogo" data-cat="bottons">Bottons &amp; Chaveiros</a></li>
+          <li><a href="#como-funciona">Como Funciona</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h3>Contato</h3>
+        <ul class="contact">
+          <li><i data-i="whatsapp"></i><a href="#" data-wa-generic target="_blank" rel="noopener" id="f-phone"></a></li>
+          <li id="f-email-li" hidden><i data-i="mail"></i><a href="#" id="f-email"></a></li>
+          <li><i data-i="clock"></i><span id="f-hours"></span></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h3>Meios de pagamento</h3>
+        <ul class="pay">
+          <li><i data-i="qr"></i> Pix</li>
+          <li><i data-i="credit-card"></i> Cartão de Crédito</li>
+        </ul>
+        <p class="pay-note">A forma de pagamento é combinada no atendimento pelo WhatsApp.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-in">
+        <p>&copy; <span id="year"></span> Jessy Criativa Personalizados. Todos os direitos reservados.</p>
+        <nav class="footer-legal" aria-label="Políticas e termos">
+          <a href="politica-de-privacidade.html">Política de Privacidade</a>
+          <a href="termos-de-uso.html">Termos de Uso</a>
+          <button type="button" data-cookie-prefs>Preferências de Cookies</button>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" id="wa-float" href="#" data-wa-generic target="_blank" rel="noopener" aria-label="Falar com a Jessy no WhatsApp"><i data-i="whatsapp"></i></a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- MODAL: BUSCA (mobile) -->
+  <div class="layer layer-search" id="layer-search" role="dialog" aria-modal="true" aria-label="Buscar produtos" aria-hidden="true">
+    <div class="search-panel">
+      <form class="search-modal-form" id="search-modal-form" autocomplete="off">
+        <i data-i="search"></i>
+        <input id="q-mobile" type="search" placeholder="O que você está buscando?" aria-label="Buscar produtos" enterkeyhint="search">
+        <button type="button" class="icon-btn" data-close aria-label="Fechar busca"><i data-i="x"></i></button>
+      </form>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <!-- DRAWER: FILTROS -->
+  <aside class="layer drawer drawer-filters" id="layer-filters" role="dialog" aria-modal="true" aria-label="Filtros" aria-hidden="true">
+    <div class="drawer-head"><h2>Filtrar</h2><button class="icon-btn" type="button" data-close aria-label="Fechar filtros"><i data-i="x"></i></button></div>
+    <div class="drawer-body" id="drawer-filters-body"></div>
+    <div class="drawer-foot">
+      <button class="btn btn-outline" type="button" data-clear-filters>Limpar</button>
+      <button class="btn btn-primary" type="button" data-close id="apply-filters">Ver produtos</button>
+    </div>
+  </aside>
+
+  <!-- DRAWER: SACOLA -->
+  <aside class="layer drawer drawer-bag" id="layer-bag" role="dialog" aria-modal="true" aria-label="Sacola do pedido" aria-hidden="true">
+    <div class="drawer-head"><h2>Meu Pedido</h2><button class="icon-btn" type="button" data-close aria-label="Fechar sacola"><i data-i="x"></i></button></div>
+    <div class="drawer-body" id="bag-body"></div>
+    <div class="drawer-foot bag-foot" id="bag-foot"></div>
+  </aside>
+
+  <!-- MODAL: QUICK VIEW -->
+  <div class="layer layer-qv" id="layer-qv" role="dialog" aria-modal="true" aria-labelledby="qv-title" aria-hidden="true">
+    <div class="qv" id="qv"></div>
+  </div>
+
+  <script src="catalogo-dados.js"></script>
+  <script src="app.js"></script>
+  <script src="cookies.js"></script>
+</body>
+</html>
